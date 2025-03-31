@@ -46,7 +46,7 @@ A **herança** nos permite realizar o reuso com a possibilidade de especializar 
 
 Por fim temos o **polimorfismo** que remete a possibilidade de algo definir um mesmo comportamento de várias forma. o polimorfismo só é possível graças ao conceito de herança.
 
-Vantagens do Paradigma Orientado a Objetos
+## Vantagens do Paradigma Orientado a Objetos
 
 * Reusabilidade: devido a possibilidade da aplicação do conceito de classe que podem ser reutilizadas em projetos diferentes, ou mesmo o conceito de herança dentro de um mesmo projeto.
 
