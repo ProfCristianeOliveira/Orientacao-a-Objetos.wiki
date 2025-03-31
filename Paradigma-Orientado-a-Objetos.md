@@ -10,6 +10,11 @@ Quando trabalhamos orientada a objetos os dados só podem ser manipulados pelas 
 
 Quando trabalhamos com programção estruturada conseguimos trabalhar com reuso, coesão e acoplamento, assim como na orientação a objetos. Entretanto, quando aumentamos a complexidade, alguns probleminhas podem ocorrer. Vejamos:
 
-* Reuso: podemos aplicar à programação estruturada ao utilizarmos  registros/headers/modularização. Quando falamos de reuso na orientação a objetos já é um conceito que faz parte do paradigma, ou seja, foi desenvolvido com esse propósito enquanto que na estruturada temos formas de fazer acontecer mas não é um conceito do paradigma.
+* Reuso: podemos aplicar à programação estruturada ao utilizarmos  registros/headers/modularização. Quando falamos de reuso na orientação a objetos já é um conceito que faz parte do paradigma, ou seja, foi desenvolvido com esse propósito enquanto que na estruturada temos formas de fazer acontecer mas não é um conceito do paradigma;
 
-* Coesão: 
+* Coesão: novamente, podemos aplicar à programação estruturada ao utilizarmos  headers/modularização. Em relação à orientação a objeto temos os conceitos de classes e suas assiciações compondo a coesão como conceitos próprios do paradigma;
+
+* Acoplamento: Podemos realizar o acoplamento na programação estruturada a partir do uso de=o acoplamento entre funções, entre funções e módulos e entremódulos. Levando em consideração os cuidados com a manutenção desse código. No paradigma orientado a objetos temos novamente o conceito de classes e suas associações sendo aplicado.
+
+Um último ponto que devemos levar em consideração é a questão do **gap semântico** existente. O Gap semântico é a diferença entre a representação de um contexto de conhecimento em um paradigma de programação.
+No caso da programação estruturada, por mais que apliquemos as estruturas de suporte, como structs e registros, para conseguir aglutinar as informações nos dados, as funções permaneceriam desassociadas. Esse gap (lacuna) de representatividade do mundo real, torna o paradigma estruturado limitado.
