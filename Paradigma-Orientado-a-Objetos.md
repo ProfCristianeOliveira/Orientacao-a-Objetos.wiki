@@ -32,3 +32,25 @@ A linguagem Smaltalk foi a primeira linguagem orientada a objeto, foi desenvolvi
 
 ## Pilares da Orientação a objetos
 
+Os principais pilares da Orientação a objeto são:
+* Abstração;
+* Encapsulamento;
+* Herança;
+* Polimorfismo.
+
+A **abstração** nada mais é do que a capacidade de  refletir o mundo real dentro do contexto necessário ao problema. Esse pilar permite que possamos generalizar e assim modelar nossos conceitos a partir de classes refletindo o estado e o comportamento dos objetos.
+
+O **encapsulamento** é a capacidade que temos de esconder a complexidade do código. Assim, se eu preciso de um comprimido, enquanto paciente, preciso apenas do comprimido pronto, não preciso saber todos os detalhes de como foi feito, quem fez, proporções de tudo, por exemplo. Desta forma, ao encapsular controlamos a visibilidade/acesso do código.
+
+A **herança** nos permite realizar o reuso com a possibilidade de especializar  entidades. Desta forma se uma entidade "é um tipo" de outra não preciso redefinir todas as características. O conceito permite que a entidade especializada absorva as características e comportamento da entidade pai.
+
+Por fim temos o **polimorfismo** que remete a possibilidade de algo definir um mesmo comportamento de várias forma. o polimorfismo só é possível graças ao conceito de herança.
+
+Vantagens do Paradigma Orientado a Objetos
+
+Reusabilidade: devido a possibilidade da aplicação do conceito de classe que podem ser reutilizadas em projetos diferentes, ou mesmo o conceito de herança dentro de um mesmo projeto.
+Legibilidade e manutenibilidade: como os códigos tem uma representação mais próxima do real devido a capacidade de abstração, é mais fácil entender o comportamento dos objetos, bem como sua implementação a partir das classes. Se o código tem maior legibilidade e por conta até do encapsulamento é possível ter uma melhor manutenibilidade.
+Flexibilidade: a flexibilidade está intimamente ligada a possibilidade de encapsulamento onde retiro a complexidade de algo que será preciso utilizar ou mesmo com a aplicação das classes torno o meu código mais flexível para ampliar o projeto.
+Robustez e confiança: Diante do controle de visibilidade consigo trazer mais segurança e assim robustez e confiabilidade ao código.
+
+
