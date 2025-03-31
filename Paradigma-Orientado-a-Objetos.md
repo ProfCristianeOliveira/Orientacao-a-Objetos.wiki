@@ -10,6 +10,6 @@ Quando trabalhamos orientada a objetos os dados só podem ser manipulados pelas 
 
 Quando trabalhamos com programção estruturada conseguimos trabalhar com reuso, coesão e acoplamento, assim como na orientação a objetos. Entretanto, quando aumentamos a complexidade, alguns probleminhas podem ocorrer. Vejamos:
 
-* Reuso: podemos aplicar à programação estruturada ao utilizarmos conceitos de registros/headers/modularização. Quando falamos de reuso na orientação a objetos já é um conceito que faz parte do paradigma, ou seja, foi desenvolvido com esse propósito enquanto que na estruturada temos formas de fazer acontecer mas não é um conceito do paradigma.
+* Reuso: podemos aplicar à programação estruturada ao utilizarmos  registros/headers/modularização. Quando falamos de reuso na orientação a objetos já é um conceito que faz parte do paradigma, ou seja, foi desenvolvido com esse propósito enquanto que na estruturada temos formas de fazer acontecer mas não é um conceito do paradigma.
 
 * Coesão: 
