@@ -50,10 +50,10 @@ Por fim temos o **polimorfismo** que remete a possibilidade de algo definir um m
 
 * Reusabilidade: devido a possibilidade da aplicação do conceito de classe que podem ser reutilizadas em projetos diferentes, ou mesmo o conceito de herança dentro de um mesmo projeto.
 
-*Legibilidade e manutenibilidade: como os códigos tem uma representação mais próxima do real devido a capacidade de abstração, é mais fácil entender o comportamento dos objetos, bem como sua implementação a partir das classes. Se o código tem maior legibilidade e por conta até do encapsulamento é possível ter uma melhor manutenibilidade.
+* Legibilidade e manutenibilidade: como os códigos tem uma representação mais próxima do real devido a capacidade de abstração, é mais fácil entender o comportamento dos objetos, bem como sua implementação a partir das classes. Se o código tem maior legibilidade e por conta até do encapsulamento é possível ter uma melhor manutenibilidade.
 
-*Flexibilidade: a flexibilidade está intimamente ligada a possibilidade de encapsulamento onde retiro a complexidade de algo que será preciso utilizar ou mesmo com a aplicação das classes torno o meu código mais flexível para ampliar o projeto.
+* Flexibilidade: a flexibilidade está intimamente ligada a possibilidade de encapsulamento onde retiro a complexidade de algo que será preciso utilizar ou mesmo com a aplicação das classes torno o meu código mais flexível para ampliar o projeto.
 
-*Robustez e confiança: Diante do controle de visibilidade consigo trazer mais segurança e assim robustez e confiabilidade ao código.
+* Robustez e confiança: Diante do controle de visibilidade consigo trazer mais segurança e assim robustez e confiabilidade ao código.
 
 
